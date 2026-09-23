@@ -53,5 +53,5 @@ N/A
 N/A
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule Page](https://github.com/cu-ecen-aeld/final-project-ryanchallacombe/wiki/Schedule-Page)
 
