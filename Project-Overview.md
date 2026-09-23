@@ -1,27 +1,41 @@
 Welcome to the final-project-ryanchallacombe wiki!
 
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+The project is motivated by a cheap laundry dryer that I have that doesn't have an alarm to sound when the cycle is complete. I've wanted to add a vibration sensor and notification scheme to this for a while. This project seems like a good opportunity. This system can be thought of in broad terms as a vibration detection and notification system. I will focus broadly on getting the core functions of the system working, and it will not be integrated with my dryer yet. 
+
+The project will use a Sensor Subassembly which can be mounted to an item for which the user wishes to sense vibration (e.g. a dryer). The Sensor Subassembly will consist of a Raspberry Pi Pico W (RP2040 microcontroller) interfaced with a LIS3DH 3-axis accelerometer Adafruit breakout module. The devices interact over I2C and will have a GPIO interrupt feature for when motion is detected. 
+
+The Raspberry Pi 4 (RPI4) will be used as a client for the Pico, and they will interface over WiFi. The RPI4 will run a custom client application to interface with the Pico. The system will make use of the [Textbelt](https://textbelt.com/) API to send text requests over a cellular network. The RPI4 will send notification to the user using this API. 
+
+![alt](https://github.com/ryanchallacombe/ecea5307-final-project/blob/main/project_diagram.png)
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The system will be built with Buildroot.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+* Raspberry Pi 4B
+* Raspberry Pi Pico W
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+## RPI4
+The project will leverage python [TCP application code](https://github.com/raspberrypi/pico-examples/tree/master/pico_w/wifi/python_test_tcp) examples during initial testing, but a custom TCP client application will be written in C for the deployed hardware. 
+
+## Pico W
+The project will leverage example code for the Pico and Pico W:
+* [TCP server](https://github.com/raspberrypi/pico-examples/tree/master/pico_w/wifi/tcp_server)
+* [LIS3DH driver](https://github.com/raspberrypi/pico-examples/tree/master/i2c/lis3dh_i2c)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+* The aesdsocket sever code will be referenced heavily as the client code is developed
+* Use of execv() and fork()
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+* Building an image for the RPI4
+* Development of a client application to run on the RPI4
+* Use of the Pico board and I2C sensor. Development of a server application for the Pico
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+This project will be done by myself.
 
 # Source Code Organization
 TBD: Modify the content below:
@@ -33,10 +47,10 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+N/A
 
 ## Team project members:
-TBD: list members. List high level role in the project for each member
+N/A
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
