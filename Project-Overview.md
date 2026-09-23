@@ -38,13 +38,9 @@ The project will leverage example code for the Pico and Pico W:
 This project will be done by myself.
 
 # Source Code Organization
-TBD: Modify the content below:
+Buildroot or Yocto Repository will be hosted [here](https://github.com/cu-ecen-aeld/final-project-ryanchallacombe)
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+RPI4 and Pico application code will be hosted [here](https://github.com/ryanchallacombe/ecea5307-final-project)
 
 # Group Overview
 N/A
