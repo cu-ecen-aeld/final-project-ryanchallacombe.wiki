@@ -50,4 +50,5 @@ N/A
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-ryanchallacombe/wiki/Schedule-Page)
+[Link to Project Schedule View](https://github.com/users/ryanchallacombe/projects/1/views/1)
 
