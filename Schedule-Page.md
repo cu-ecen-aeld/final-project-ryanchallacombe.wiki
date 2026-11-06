@@ -15,7 +15,7 @@
 | Sprint 3  | ❌ | Ryan Challacombe | [Integration: VM / Pico](https://github.com/ryanchallacombe/ecea5307-final-project/issues/12) |
 | Sprint 3  | ❌ | Ryan Challacombe | [Integration: RPI4 / Pico](https://github.com/ryanchallacombe/ecea5307-final-project/issues/11) |
 | Sprint 3  | ❌ | Ryan Challacombe | [Start/stop script for client application](https://github.com/ryanchallacombe/ecea5307-final-project/issues/10) |
-| Sprint 3  | ❌ | Ryan Challacombe | [Auto start client code on RPI4 image](https://github.com/ryanchallacombe/ecea5307-final-project/issues/13) |
+| Sprint 3  | 🔴 | Ryan Challacombe | [Auto start client code on RPI4 image](https://github.com/ryanchallacombe/ecea5307-final-project/issues/13) |
 
 ## Status Icon Legend
 * ❌ Not started (Issue should include DoD)
