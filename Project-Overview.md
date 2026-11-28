@@ -18,7 +18,8 @@ The system will be built with Buildroot.
 
 # Open Source Projects Used
 ## RPI4
-The project will leverage python [TCP application code](https://github.com/raspberrypi/pico-examples/tree/master/pico_w/wifi/python_test_tcp) examples during initial testing, but a custom TCP client application will be written in C for the deployed hardware. 
+* The project will leverage python [TCP application code](https://github.com/raspberrypi/pico-examples/tree/master/pico_w/wifi/python_test_tcp) examples during initial testing, but a custom TCP client application will be written in C for the deployed hardware. 
+* [readline.c](https://man7.org/tlpi/code/online/dist/sockets/read_line.c.html) by Michael Kerrisk
 
 ## Pico W
 The project will leverage example code for the Pico and Pico W:
