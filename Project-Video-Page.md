@@ -1,5 +1,5 @@
 # Overview
-This page provide's an overview of <studentname's> contribution to the AESD Final Project
+This page provide's an overview of Ryan Challacombe's contribution to the AESD Final Project. Note that this was a single person project.
 
 # Video Outline
 Link to final project demonstration video: [demo video](https://drive.google.com/file/d/1i1NCKoHk2Dnc4KO0IOymcpdn3Jqdwu_k/view?usp=sharing)
