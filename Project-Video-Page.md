@@ -2,7 +2,7 @@
 This page provide's an overview of <studentname's> contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+Link to final project demonstration video: [demo video](https://drive.google.com/file/d/1i1NCKoHk2Dnc4KO0IOymcpdn3Jqdwu_k/view?usp=sharing)
 
 The video demonstrates:
 
